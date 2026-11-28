@@ -629,7 +629,7 @@ a:active {
 
 a.footer-social-link {
   color: var(--color-text-primary);
-  font-size: 2rem;
+  font-size: 3rem;
 }
 /* -------------------------------------------------------------------------- */
 /* 🧭 Hyperlink Class Styles                                                  */
@@ -707,7 +707,6 @@ a.nav-link-primary:hover {
   align-items: center;
   justify-content: center;
   min-height: 3rem;
-  background: yellowgreen;
 }
 .nav-branding {
   display: flex;
@@ -905,7 +904,7 @@ a.nav-link-primary:hover {
     auto-fit,
     minmax(300px, 1fr)
   ); /* Creates a responsive grid */
-  grid-gap: 2rem; /* Space between grid items */
+  /* Space between grid items */
   /* The auto-fit and minmax() function help ensure responsiveness across screen sizes */
 }
 
@@ -1114,7 +1113,6 @@ a.nav-link-primary:hover {
 .footer-contact-social {
   grid-column: 1 / 3;
   grid-row: 2 / 3;
-  align-items: flex-end;
   display: flex;
   flex-direction: column;
 }
@@ -1815,7 +1813,7 @@ to keep your styles reusable and consistent.
   /* ------------------------------- */
   .footer-full-width {
     grid-row: 3 / 4;
-    grid-column: 1 / 3; /* Spans all three columns */
+    grid-column: 2 / 3; /* Spans all three columns */
     text-align: center;
     align-self: end; /* Aligns content to bottom */
   }
