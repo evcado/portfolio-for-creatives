@@ -110,18 +110,18 @@
   --font-family-project-title: "DM Sans", sans-serif;
 
   /* Core Colours */
-  --color-text-primary: #ffffff;
-  --color-text-secondary: #ffffff;
+  --color-text-primary: #6f0c2a;
+  --color-text-secondary: #fefbf3;
   --color-accent-primary: #6f0c2a;
-  --color-accent-secondary: #ffffff;
+  --color-accent-secondary: #fefbf3;
   --color-overlay-primary: rgba(0, 0, 0, 0.5);
   --color-highlight: rgb(0, 0, 0);
   --color-fallback: #000000; /* Fallback color for glitch effect on 404 page */
   /* Backgrounds */
-  --color-bg: #fdfdfd;
-  --color-bg-about: #f5f5f5;
-  --color-bg-footer: #f5f5f5;
-  --color-bg-holding-page: rgba(254, 254, 254, 0.6);
+  --color-bg: #fefbf3;
+  --color-bg-about: #fefbf3;
+  --color-bg-footer: #fefbf3;
+  --color-bg-holding-page: #fefbf3;
   /* Headings */
   --h1-color: #6f0c2a;
   --h2-color: #6f0c2a;
@@ -130,38 +130,38 @@
   --h5-color: #ffffff;
   --h6-color: #000000;
   /* Special Text Colours */
-  --color-text-holding-title: #000000;
+  --color-text-holding-title: #6f0c2a;
   --color-text-project-category: #6f0c2a;
   --color-text-project-description: #6f0c2a;
-  --color-text-project-sidebar: #222;
-  --color-text-project-title: #000000;
+  --color-text-project-sidebar: #6f0c2a;
+  --color-text-project-title: #6f0c2a;
   --color-text-work-grid-title: #6f0c2a;
   /* Link States */
   --color-link: #6f0c2a;
-  --color-link-hover: #111;
-  --color-link-visited: #16382e;
+  --color-link-hover: #e04083;
+  --color-link-visited: #6f0c2a;
   /* Navigation */
   --color-nav-link: #6f0c2a;
-  --color-nav-link-hover: #000000;
+  --color-nav-link-hover: #e04083;
   --color-nav-arrow: #6f0c2a;
   --color-nav-arrow-hover: #6f0c2a;
   --color-nav-arrow-stroke: #6f0c2a;
   --color-nav-arrow-stroke-hover: #000;
   /* Components */
-  --color-bg-full-width: #ffffff;
-  --color-bg-project-description: #ffffff;
+  --color-bg-full-width: #fefbf3;
+  --color-bg-project-description: #fefbf3;
   --color-bg-sidebar-project: orangered;
   --color-bg-sidebar-work: lemonchiffon;
   --color-gradient-hero: linear-gradient(90deg, #ff00ff, #00ffff);
   --color-gradient-project-details: linear-gradient(
     -225deg,
-    #ffffff 0%,
-    #f3f1f3 50%,
-    #ffffff 100%
+    #fefbf3 0%,
+    #fefbf3 50%,
+    #fefbf3 100%
   );
   /* Special Elements */
   --color-icon-heart: rgb(255, 255, 255);
-  --color-text-holding-footer: #f8f8ff;
+  --color-text-holding-footer: #fefbf3;
   --color-bg-selection: #db97aa;
   --color-shadow-stroke: rgba(0, 0, 0, 0.4);
   /* Assets */
@@ -628,7 +628,7 @@ a:active {
 }
 
 a.footer-social-link {
-  color: var(--color-text-primary);
+  color: var(--color-text-secondary);
   font-size: 3rem;
 }
 /* -------------------------------------------------------------------------- */
