@@ -126,7 +126,7 @@
   --h1-color: #6f0c2a;
   --h2-color: #6f0c2a;
   --h3-color: #6f0c2a;
-  --h4-color: #000000;
+  --h4-color: #6f0c2a;
   --h5-color: #ffffff;
   --h6-color: #000000;
   /* Special Text Colours */
@@ -1480,19 +1480,18 @@ a.nav-link-primary:hover {
 /* A great 404 page is a chance to leave a memorable impression when visitors land on a page that doesn't exist. Consider customizing this page to be more engaging, humorous, or on-brand with your site. Check out error.css for the gradient and glitch effect. */
 
 .error-headline-wrapper {
-  width: 85%;
   display: flex;
   flex-direction: column;
   flex: 1;
   align-items: center;
   justify-content: center;
-  padding: var(--padding-small);
+  padding: var(--padding-large);
   text-align: center;
   margin: 0 auto;
 }
 
-.error-page-animation {
-  width: 25rem;
+.error-message {
+  margin: 5rem;
 }
 
 /*
@@ -1643,7 +1642,7 @@ to keep your styles reusable and consistent.
     grid-template-columns: repeat(2, 1fr);
   }
   .error-headline-wrapper {
-    padding-top: var(--padding-small);
+    padding-top: var(--padding-ultra);
     padding-bottom: var(--padding-small);
     padding-left: var(--padding-ultra);
     padding-right: var(--padding-ultra);
