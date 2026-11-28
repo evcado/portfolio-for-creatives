@@ -884,6 +884,14 @@ a.nav-link-primary:hover {
   margin: var(--padding-medium);
 }
 
+/*  Work padding on Mobile */
+@media (max-width: 767px) {
+  .main-work-section {
+    border-top: 2px solid var(--color-accent-primary);
+    margin: var(--padding-small);
+  }
+}
+
 /* Work Sidebar on Mobile */
 .work-sidebar {
   width: 100%;
@@ -1043,6 +1051,13 @@ a.nav-link-primary:hover {
   padding: 0rem;
 }
 
+/* details about me but mobile*/
+@media (max-width: 767px) {
+  .details.about-me {
+    flex-direction: column;
+  }
+}
+
 .about-divider {
   border: none;
   height: 1px;
@@ -1135,6 +1150,15 @@ a.nav-link-primary:hover {
   grid-row: 4 / 5;
   text-align: center; /* Center copyright text */
   align-self: end; /* Push to bottom */
+}
+
+/* Footer full width but for mobile */
+@media (max-width: 767px) {
+  .footer-full-width {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    text-align: left;
+  }
 }
 
 /* ------------------------------- */
