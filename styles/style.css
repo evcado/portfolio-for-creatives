@@ -1084,6 +1084,16 @@ a.nav-link-primary:hover {
   margin-bottom: 2rem;
   margin-top: 1.4rem;
 }
+
+@media (max-width: 767px) {
+  .Extra-bold {
+    font-size: 2rem;
+  }
+
+  .about-info {
+    font-size: 1.2rem;
+  }
+}
 /* 
 
 ███████  ██████   ██████  ████████ ███████ ██████  
