@@ -463,7 +463,7 @@ h1 {
 }
 
 h2 {
-  font-size: 2rem;
+  font-size: 1rem;
   font-family: var(--font-family-heading);
   line-height: 1.2;
   margin-bottom: 0.5rem;
@@ -1271,13 +1271,14 @@ a.nav-link-primary:hover {
 /* Full-width wrapper for the project section */
 .project-wrapper-full-width {
   width: 100%;
-  padding: var(--padding-small);
+  padding: var(--padding-medium);
 }
 
 /* Container for the project content with full-width display */
 .project-full-width {
   width: 100%;
   margin-bottom: 2rem;
+  padding: var(--padding-small);
 }
 
 /* Sidebar Styles */
@@ -1619,7 +1620,7 @@ to keep your styles reusable and consistent.
   }
 
   h2 {
-    font-size: 2.25rem;
+    font-size: 1.25rem;
   }
 
   h3 {
