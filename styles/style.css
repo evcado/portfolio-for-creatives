@@ -1277,7 +1277,7 @@ a.nav-link-primary:hover {
 /* Full-width wrapper for the project section */
 .project-wrapper-full-width {
   width: 100%;
-  padding: var(--padding-medium);
+  padding: var(--padding-small);
 }
 
 /* Container for the project content with full-width display */
