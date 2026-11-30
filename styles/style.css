@@ -411,7 +411,6 @@ svg {
   position: relative;
   overflow: hidden;
   width: 100%;
-  padding-top: 56.25%; /* 16:9 Aspect Ratio (because 9 ÷ 16 = 0.5625) */
   margin-bottom: 1rem;
 }
 /* The iframe is absolutely positioned to fill the container */
@@ -856,6 +855,13 @@ a.nav-link-primary:hover {
 /* These styles create the layout for your work portfolio and project pages    */
 /* The goal is to showcase your projects and provide a responsive, clean UI  */
 /* -------------------------------------------------------------------------- */
+
+/* Responsive video container for project videos */
+.responsive-video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 
 /* Work wrapper (takes up available space) */
 .main-work-section {
