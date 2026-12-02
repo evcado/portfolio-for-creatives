@@ -1292,20 +1292,20 @@ a.nav-link-primary:hover {
 /* Full-width wrapper for the project section */
 .project-wrapper-full-width {
   width: 100%;
-  padding: var(--padding-small);
+  padding: var(--padding-tiny);
 }
 
 /* Container for the project content with full-width display */
 .project-full-width {
   width: 100%;
   margin-bottom: 2rem;
-  padding: var(--padding-small);
+  padding: var(--padding-tiny);
 }
 
 /* Sidebar Styles */
 .project-aside {
   width: 100%;
-  padding: var(--padding-small);
+  padding: var(--padding-tiny);
   display: flex;
   flex-direction: column;
   color: var(--color-text-project-sidebar);
