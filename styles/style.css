@@ -517,6 +517,11 @@ p {
   color: var(--color-accent-secondary);
 }
 
+.page-header {
+  font-size: 3rem;
+  color: yellowgreen;
+}
+
 strong {
   font-weight: 600; /* Makes text bold */
 }
@@ -538,6 +543,9 @@ sup {
 
 /* Main hero headline — usually sits in the intro section */
 .hero-headline {
+  font-size: 2.3rem;
+  line-height: 1;
+  font-weight: 600;
   max-width: 20ch; /* Optimal line length for readability (~40 characters) */
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
 }
@@ -556,6 +564,14 @@ sup {
   line-height: 1.2;
   color: var(--color-text-project-description);
   margin-bottom: 1rem;
+}
+
+.hero-description {
+  font-size: 1.525rem;
+  line-height: 1.2;
+  color: var(--color-text-project-description);
+  margin-bottom: 1rem;
+  text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
 }
 
 /* 🧱 Full-width headings — useful in layouts that span edge-to-edge */
@@ -1091,7 +1107,6 @@ a.nav-link-primary:hover {
 .about-grid-text {
   grid-column: 1 / 2; /* Text spans the first column */
   grid-row: 2 / 3; /* Text spans the second row */
-  margin-right: 8rem;
 }
 
 .about-info {
@@ -1100,15 +1115,6 @@ a.nav-link-primary:hover {
   margin-top: 1.4rem;
 }
 
-@media (max-width: 767px) {
-  .Extra-bold {
-    font-size: 2rem;
-  }
-
-  .about-info {
-    font-size: 1.2rem;
-  }
-}
 /* 
 
 ███████  ██████   ██████  ████████ ███████ ██████  
@@ -1642,6 +1648,11 @@ to keep your styles reusable and consistent.
     font-size: 1.625rem;
   }
 
+  .page-header {
+    font-size: 3.5rem;
+    color: hotpink;
+  }
+
   .h1-full-width,
   .h2-full-width {
     width: 70%;
@@ -1688,8 +1699,9 @@ to keep your styles reusable and consistent.
   }
 
   .hero-headline-wrapper {
-    padding-bottom: var(--padding-jumbo);
-    grid-template-columns: repeat(2, 1fr);
+    padding-bottom: var(--padding-tiny);
+    grid-template-columns: 3fr 1fr;
+    align-items: center;
   }
   .error-headline-wrapper {
     padding-top: var(--padding-ultra);
@@ -1698,6 +1710,10 @@ to keep your styles reusable and consistent.
     padding-right: var(--padding-ultra);
   }
 
+  /* Text section in the About page grid */
+  .about-grid-text {
+    margin-right: 8rem;
+  }
   .error-404 {
     font-size: 5rem;
   }
