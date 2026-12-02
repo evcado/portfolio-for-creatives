@@ -512,6 +512,11 @@ p {
 .about-paragraph {
   color: var(--color-accent-primary);
 }
+
+.footer-text {
+  color: var(--color-accent-secondary);
+}
+
 strong {
   font-weight: 600; /* Makes text bold */
 }
@@ -629,6 +634,10 @@ a:active {
 a.footer-social-link {
   color: var(--color-text-secondary);
   font-size: 3rem;
+}
+
+a.footer-link {
+  color: var(--color-text-secondary);
 }
 /* -------------------------------------------------------------------------- */
 /* 🧭 Hyperlink Class Styles                                                  */
@@ -1842,6 +1851,7 @@ to keep your styles reusable and consistent.
   .footer-contact-social {
     grid-row: 1 / 2;
     grid-column: 3 / 4;
+    align-items: flex-end;
   }
 
   a.footer-social-link {
