@@ -465,7 +465,6 @@ h2 {
   font-size: 1rem;
   font-family: var(--font-family-heading);
   line-height: 1.2;
-  margin-bottom: 0.5rem;
   color: var(--h2-color);
 }
 
@@ -520,6 +519,11 @@ p {
 .page-header {
   font-size: 1.75rem;
   font-weight: 600;
+}
+
+.about-header {
+  font-size: 3.75rem;
+  font-weight: 800;
 }
 
 .about-item-title {
@@ -600,14 +604,16 @@ sup {
 
 /* 📂 Project grid title — used in grid view (like a portfolio gallery) */
 .work-grid-project-title {
-  font-size: 2rem;
+  font-size: 1.5rem;
   color: var(--color-text-work-grid-title);
   text-wrap: balance;
+  margin-bottom: 0.25rem;
 }
 
 /* 🏷️ Project category label — displays the type or role of the project */
 .work-grid-project-category {
   color: var(--color-text-project-category);
+  font-size: 1rem;
 }
 
 /*
@@ -732,7 +738,8 @@ a.nav-link-primary:hover {
 .hero-text {
   display: flex;
   flex-direction: column;
-  padding: var(--padding-large);
+  align-items: center;
+  text-align: center;
 }
 
 .hero-header {
@@ -813,8 +820,10 @@ a.nav-link-primary:hover {
 }
 
 .hero-image {
-  width: 450px;
+  width: 350px;
+  max-width: 100%;
   height: auto;
+  margin-inline: auto;
 }
 
 .hero-line {
@@ -1714,6 +1723,15 @@ to keep your styles reusable and consistent.
   .nav-branding-logo {
     width: 20rem;
     /* TODO: Adjust the width of the logo on large devices here. */
+  }
+
+  .hero-image {
+    width: 400px;
+  }
+
+  .hero-text {
+    align-items: flex-start;
+    text-align: left;
   }
 
   .hero-headline-wrapper {
