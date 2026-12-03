@@ -1758,7 +1758,7 @@ to keep your styles reusable and consistent.
     margin-right: 8rem;
   }
   .error-image {
-    width: 350px;
+    width: 600px;
     max-width: 100%;
     height: auto;
     margin-inline: auto;
