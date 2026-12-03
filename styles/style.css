@@ -970,7 +970,7 @@ a.nav-link-primary:hover {
   display: grid;
   grid-template-columns: repeat(
     auto-fit,
-    minmax(300px, 1fr)
+    minmax(400px, 1fr)
   ); /* Creates a responsive grid */
   /* Space between grid items */
   /* The auto-fit and minmax() function help ensure responsiveness across screen sizes */
@@ -1479,6 +1479,20 @@ a.nav-link-primary:hover {
   border-radius: var(--radius-sm);
 }
 
+/* Project Services */
+a.button {
+  display: inline-block;
+  padding: var(--padding-tiny);
+  border: 1px var(--color-accent-primary) solid;
+  border-radius: var(--radius-sm);
+}
+a.button:hover {
+  border: 1px var(--color-bg-selection) solid;
+  background: var(--color-accent-primary);
+  color: var(--color-accent-secondary);
+  border: 1px var(--color-accent-primary) solid;
+}
+
 /*
 
 ██████  ██       ██████   ██████      ██ ██████  ███████ ███████ ██    ██ ███    ███ ███████ 
@@ -1637,7 +1651,7 @@ to keep your styles reusable and consistent.
 @media (min-width: 768px) {
   /* TODO: Adjust  layout for tablets */
   .grid {
-    grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
     grid-gap: 1rem;
   }
 }
@@ -1649,6 +1663,10 @@ to keep your styles reusable and consistent.
 @media (min-width: 992px) {
   /* TODO: Add or adjust styles here for large devices. */
 
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+  }
   .flex-row {
     flex-direction: row; /* Changes to row layout on larger screens */
   }
@@ -1726,10 +1744,6 @@ to keep your styles reusable and consistent.
   .nav-branding-logo {
     width: 20rem;
     /* TODO: Adjust the width of the logo on large devices here. */
-  }
-
-  .hero-image {
-    width: 400px;
   }
 
   .hero-text {
@@ -1969,6 +1983,12 @@ to keep your styles reusable and consistent.
 
 @media (min-width: 1200px) {
   /* TODO: Add styles here for X-large devices. */
+
+  /* Defining the work page grid */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(650px, 1fr));
+  }
 }
 
 /* XX-Large devices (larger desktops, 1400px and up) */
