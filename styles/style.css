@@ -994,6 +994,22 @@ a.nav-link-primary:hover {
   padding-bottom: var(--padding-large);
 }
 
+/* start of work page new styles */
+
+.project-card {
+  background-color: var(--color-bg);
+}
+
+.project-card-title {
+  color: var(--color-text-primary);
+}
+
+.project-card-category {
+  color: var(--color-text-secondary);
+}
+
+/* end of work page new styles */
+
 .image-hover {
   position: relative;
   overflow: hidden;
