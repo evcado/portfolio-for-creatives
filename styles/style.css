@@ -554,9 +554,9 @@ sup {
 
 /* Main hero headline — usually sits in the intro section */
 .hero-headline {
-  font-size: 2.3rem;
+  font-size: 4.5rem;
   line-height: 1;
-  font-weight: 600;
+  font-weight: 800;
   max-width: 20ch; /* Optimal line length for readability (~40 characters) */
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
 }
@@ -579,6 +579,7 @@ sup {
 
 .hero-description {
   line-height: 1.2;
+  font-size: 2rem;
   color: var(--color-text-project-description);
   margin-bottom: 1rem;
   max-width: 60ch;
@@ -822,7 +823,7 @@ a.nav-link-primary:hover {
 }
 
 .hero-image {
-  width: 350px;
+  width: 75%;
   max-width: 100%;
   height: auto;
   margin-inline: auto;
@@ -1795,15 +1796,25 @@ to keep your styles reusable and consistent.
     padding-bottom: var(--padding-large);
   }
 
+  .error-description {
+    line-height: 1.2;
+    font-size: 2.25rem;
+    color: var(--color-text-project-description);
+    margin-bottom: 1rem;
+    max-width: 60ch;
+    text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
+  }
+
   .error-text {
     display: flex;
     flex-direction: column;
     align-items: center;
+    max-width: 80ch;
+    gap: 1rem;
     text-align: center;
+    text-wrap: balance;
   }
 
-  .error-headline {
-  }
   .error-404 {
     font-size: 5rem;
   }
@@ -2003,7 +2014,7 @@ to keep your styles reusable and consistent.
   /* Defining the work page grid */
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(650px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(630px, 1fr));
   }
 }
 
