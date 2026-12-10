@@ -219,6 +219,30 @@ html {
      If you want to use the default browser cursor, just delete this line. */
 }
 
+a:hover,
+button:hover {
+  cursor:
+    url("../assets/temp/up-cursor-hover.png") 16 16,
+    pointer;
+}
+
+a,
+button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"] {
+  cursor: pointer;
+}
+
+[role="slider"],
+[draggable="true"] {
+  cursor: grab;
+}
+
+[draggable="true"]:active {
+  cursor: grabbing;
+}
+
 /* Ensure all elements, including pseudo-elements, follow border-box sizing */
 *,
 *:before,
