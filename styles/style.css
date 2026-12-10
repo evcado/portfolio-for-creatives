@@ -980,10 +980,8 @@ a.nav-link-primary:hover {
 /* Defining the work page grid */
 .grid {
   display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(400px, 1fr)
-  ); /* Creates a responsive grid */
+  grid-template-columns: width 100%; /* Creates a responsive grid */
+  width: 100%;
   /* Space between grid items */
   /* The auto-fit and minmax() function help ensure responsiveness across screen sizes */
 }
@@ -992,6 +990,7 @@ a.nav-link-primary:hover {
 .work-page-grid-item,
 .overlay-container {
   width: 100%;
+  min-width: 0; /* Minimum width for each grid item */
   height: auto;
   position: relative; /* Needed to position the overlay */
 }
