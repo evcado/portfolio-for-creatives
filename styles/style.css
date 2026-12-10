@@ -554,7 +554,7 @@ sup {
 
 /* Main hero headline — usually sits in the intro section */
 .hero-headline {
-  font-size: 4rem;
+  font-size: 3.5rem;
   line-height: 1;
   font-weight: 800;
   max-width: 20ch; /* Optimal line length for readability (~40 characters) */
@@ -1790,7 +1790,7 @@ to keep your styles reusable and consistent.
   }
 
   .hero-headline {
-    font-size: 4.25rem;
+    font-size: 4rem;
     text-align: left;
   }
 
