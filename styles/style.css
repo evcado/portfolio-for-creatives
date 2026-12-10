@@ -554,7 +554,7 @@ sup {
 
 /* Main hero headline — usually sits in the intro section */
 .hero-headline {
-  font-size: 4.5rem;
+  font-size: 4rem;
   line-height: 1;
   font-weight: 800;
   max-width: 20ch; /* Optimal line length for readability (~40 characters) */
@@ -579,7 +579,7 @@ sup {
 
 .hero-description {
   line-height: 1.2;
-  font-size: 2rem;
+  font-size: 1.5rem;
   color: var(--color-text-project-description);
   margin-bottom: 1rem;
   max-width: 60ch;
@@ -742,6 +742,7 @@ a.nav-link-primary:hover {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  order: 2;
 }
 
 .hero-header {
@@ -787,11 +788,11 @@ a.nav-link-primary:hover {
 
 .hero-headline-wrapper {
   padding: var(--padding-small);
-  display: grid;
+  display: flex;
+  flex-direction: column;
   margin-top: 2rem;
   grid-template-columns: 1fr;
   gap: 2rem;
-  align-items: start;
 }
 
 /*.hero-headline-wrapper {
@@ -823,6 +824,7 @@ a.nav-link-primary:hover {
 }
 
 .hero-image {
+  order: 1;
   width: 75%;
   max-width: 100%;
   height: auto;
@@ -1763,9 +1765,17 @@ to keep your styles reusable and consistent.
     /* TODO: Adjust the width of the logo on large devices here. */
   }
 
+  .hero-image {
+    order: 2;
+    width: 75%;
+    justify-self: end;
+  }
+
   .hero-text {
+    order: 1;
     align-items: flex-start;
-    text-align: left;
+    text-align: center;
+    order: initial;
   }
 
   .hero-headline-wrapper {
@@ -1774,7 +1784,18 @@ to keep your styles reusable and consistent.
     padding-left: var(--padding-jumbo);
     padding-bottom: var(--padding-tiny);
     grid-template-columns: 1fr 1fr;
+    flex-direction: row;
+    display: grid;
     align-items: center;
+  }
+
+  .hero-headline {
+    font-size: 4.25rem;
+    text-align: left;
+  }
+
+  .hero-description {
+    font-size: 2rem;
   }
 
   .error-headline-wrapper {
