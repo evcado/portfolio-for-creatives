@@ -953,6 +953,10 @@ a.nav-link-primary:hover {
     border-top: 2px solid var(--color-accent-primary);
     margin: var(--padding-small);
   }
+
+  .work-page-grid-item {
+    min-width: 0;
+  }
 }
 
 /* Work Sidebar on Mobile */
