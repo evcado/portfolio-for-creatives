@@ -669,6 +669,11 @@ a.footer-social-link {
 a.footer-link {
   color: var(--color-text-secondary);
 }
+
+a.footer-link:hover {
+  color: var(--color-nav-link-hover);
+}
+
 /* -------------------------------------------------------------------------- */
 /* 🧭 Hyperlink Class Styles                                                  */
 /* These are custom styles for specific types of navigation links             */
